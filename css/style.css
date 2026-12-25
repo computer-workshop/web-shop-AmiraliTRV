@@ -436,3 +436,238 @@ footer {
         padding: 35px 6%;
     }
 }
+
+
+/* ============================= */
+/* Products Page */
+/* ============================= */
+
+/* Products Introduction */
+
+.products-intro {
+    text-align: center;
+    padding: 60px 20px 35px;
+}
+
+.products-intro h1 {
+    color: #241710;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.products-intro p {
+    color: #593B2B;
+    font-size: 16px;
+    line-height: 2;
+}
+
+
+/* Product Categories */
+
+.product-categories {
+    padding: 25px 8%;
+    text-align: center;
+}
+
+.product-categories h2 {
+    color: #241710;
+    margin-bottom: 25px;
+}
+
+.product-categories .category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.product-categories .category-item {
+    display: block;
+    padding: 12px 22px;
+    background-color: #EADCC8;
+    color: #241710;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.product-categories .category-item:hover {
+    background-color: #593B2B;
+    color: #FFFFFF;
+}
+
+
+/* Product Search */
+
+.product-search {
+    padding: 35px 8%;
+    text-align: center;
+}
+
+.product-search h2 {
+    color: #241710;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #A67C52;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.search-box button {
+    padding: 12px 25px;
+    background-color: #593B2B;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.product-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.product-filters button {
+    padding: 10px 18px;
+    background-color: #F8F3EA;
+    color: #593B2B;
+    border: 1px solid #A67C52;
+    border-radius: 20px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-filters button:hover {
+    background-color: #593B2B;
+    color: white;
+}
+
+
+/* Product Groups */
+
+.products-section {
+    padding: 35px 8%;
+}
+
+.products-section > h2 {
+    text-align: center;
+    color: #241710;
+    margin-bottom: 40px;
+}
+
+.product-group {
+    margin-bottom: 55px;
+    scroll-margin-top: 30px;
+}
+
+.product-group > h3 {
+    color: #593B2B;
+    font-size: 23px;
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #EADCC8;
+}
+
+.product-group .product-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.product-group .product-card {
+    background-color: #FFFFFF;
+    border: 1px solid #EADCC8;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product-group .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(36, 23, 16, 0.12);
+}
+
+.product-group .product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-group .product-card h3 {
+    color: #241710;
+    margin-bottom: 12px;
+}
+
+.product-group .product-card p {
+    color: #593B2B;
+    margin-bottom: 10px;
+}
+
+.product-group .product-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 22px;
+    background-color: #593B2B;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.product-group .product-card a:hover {
+    background-color: #A67C52;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .products-intro h1 {
+        font-size: 25px;
+    }
+
+    .products-section {
+        padding: 25px 5%;
+    }
+
+    .product-group .product-list {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    .product-categories,
+    .product-search {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+}
