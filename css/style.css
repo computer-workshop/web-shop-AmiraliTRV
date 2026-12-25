@@ -671,3 +671,127 @@ footer {
     }
 
 }
+
+/* Product Details Page */
+
+.product-details {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 30px;
+    background-color: #F8F3EA;
+    border-radius: 16px;
+}
+
+.product-details-image {
+    flex: 1;
+}
+
+.product-details-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.product-details-info {
+    flex: 1;
+}
+
+.product-details-info h1 {
+    color: #241710;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.product-category {
+    color: #A67C52;
+    margin-bottom: 15px;
+}
+
+.product-description {
+    line-height: 2;
+    color: #593B2B;
+    margin-bottom: 20px;
+}
+
+.product-details-info p {
+    margin-bottom: 12px;
+}
+
+.product-price {
+    color: #593B2B;
+    font-size: 25px;
+    margin: 25px 0;
+}
+
+/* Product Specifications */
+
+.product-specifications,
+.related-products {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.product-specifications h2,
+.related-products h2 {
+    color: #241710;
+    margin-bottom: 25px;
+}
+
+.product-specifications table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #F8F3EA;
+}
+
+.product-specifications th,
+.product-specifications td {
+    border: 1px solid #EADCC8;
+    padding: 15px;
+    text-align: right;
+}
+
+.product-specifications th {
+    background-color: #593B2B;
+    color: #F8F3EA;
+}
+
+.product-specifications tr:nth-child(even) {
+    background-color: #EADCC8;
+}
+
+/* Responsive Product Details */
+
+@media (max-width: 768px) {
+    .product-details {
+        flex-direction: column;
+        gap: 25px;
+        margin: 30px 15px;
+        padding: 20px;
+    }
+
+    .product-details-info h1 {
+        font-size: 24px;
+    }
+
+    .product-details-image img {
+        max-width: 100%;
+    }
+
+    .product-specifications,
+    .related-products {
+        margin: 35px 15px;
+        padding: 10px;
+    }
+
+    .product-specifications th,
+    .product-specifications td {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
