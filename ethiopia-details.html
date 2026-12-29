@@ -1,33 +1,39 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 
 <head>
-    مشاهده محصول
-    </a>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>قهوه اتیوپی یرگاچف| Dark Roast</title>
+    <title>قهوه اتیوپی یرگاچف | Dark Roast</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
     <!-- Header -->
-    <header>
-        <div class="logo">
-            <h2>☕ Dark Roast</h2>
-        </div>
+    <header class="site-header">
+        <div class="container header-content">
 
-        <nav>
-            <a href="index.html">صفحه اصلی</a>
-            <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید</a>
-            <a href="orders.html">سفارش‌های من</a>
-        </nav>
+            <div class="logo">
+                <h2>☕ Dark Roast</h2>
+            </div>
+
+            <nav class="main-nav">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="products.html">محصولات</a>
+                <a href="cart.html">
+                    سبد خرید
+                    (<span id="cart-count">0</span>)
+                </a>
+                <a href="orders.html">سفارش‌های من</a>
+            </nav>
+
+        </div>
     </header>
+
 
     <main>
 
@@ -35,11 +41,14 @@
         <section class="product-details">
 
             <div class="product-details-image">
+
                 <img
                     src="images/ethiopia.jpg.png"
                     alt="قهوه اتیوپی یرگاچف"
                 >
+
             </div>
+
 
             <div class="product-details-info">
 
@@ -56,32 +65,38 @@
                 </p>
 
                 <p>وزن: ۲۵۰ گرم</p>
+
                 <p>درجه رست: متوسط</p>
+
                 <p>خاستگاه: اتیوپی</p>
 
                 <h2 class="product-price">
                     ۴۲۰٬۰۰۰ تومان
                 </h2>
 
-                <a href="cart.html" class="hero-button">
+                <button
+                    type="button"
+                    class="hero-button add-to-cart"
+                    data-id="ethiopia"
+                    data-name="قهوه اتیوپی یرگاچف"
+                    data-price="420000"
+                    data-image="images/ethiopia.jpg.png"
+                >
                     افزودن به سبد خرید
-                </a>
+                </button>
 
             </div>
 
         </section>
+
 
         <!-- Product Specifications -->
         <section class="product-specifications">
 
             <h2>مشخصات محصول</h2>
 
-            <!-- Product Specifications -->
-        <section class="product-specifications">
-
-            <h2>مشخصات محصول</h2>
-
             <table>
+
                 <tr>
                     <th>ویژگی</th>
                     <th>مشخصات</th>
@@ -89,7 +104,7 @@
 
                 <tr>
                     <td>نام محصول</td>
-                    <td>کلمبیا سوپریمو</td>
+                    <td>قهوه اتیوپی یرگاچف</td>
                 </tr>
 
                 <tr>
@@ -99,7 +114,7 @@
 
                 <tr>
                     <td>خاستگاه</td>
-                    <td>کلمبیا</td>
+                    <td>اتیوپی</td>
                 </tr>
 
                 <tr>
@@ -111,11 +126,16 @@
                     <td>نوع محصول</td>
                     <td>قهوه دانه</td>
                 </tr>
+
+                <tr>
+                    <td>قیمت</td>
+                    <td>۴۲۰٬۰۰۰ تومان</td>
+                </tr>
+
             </table>
 
-        
-
         </section>
+
 
         <!-- Related Products -->
         <section class="related-products">
@@ -124,6 +144,8 @@
 
             <div class="product-list">
 
+
+                <!-- Colombia -->
                 <article class="product-card">
 
                     <img
@@ -132,15 +154,19 @@
                     >
 
                     <h3>کلمبیا سوپریمو</h3>
+
                     <p>۲۵۰ گرم | رست متوسط</p>
+
                     <p>۳۹۰٬۰۰۰ تومان</p>
 
-                    <a href="products.html">
-                        مشاهده محصولات
+                    <a href="colombia-details.html">
+                        مشاهده محصول
                     </a>
 
                 </article>
 
+
+                <!-- Classic Espresso -->
                 <article class="product-card">
 
                     <img
@@ -149,11 +175,13 @@
                     >
 
                     <h3>اسپرسو کلاسیک</h3>
+
                     <p>۱ کیلوگرم | رست تیره</p>
+
                     <p>۱٬۱۵۰٬۰۰۰ تومان</p>
 
-                    <a href="products.html">
-                        مشاهده محصولات
+                    <a href="classic-espresso-details.html">
+                        مشاهده محصول
                     </a>
 
                 </article>
@@ -164,34 +192,57 @@
 
     </main>
 
+
     <!-- Footer -->
-    <footer>
+    <footer class="site-footer">
 
         <div class="footer-content">
 
             <div class="footer-logo">
+
                 <h2>☕ Dark Roast</h2>
-                <p>تجربه‌ای متفاوت از دنیای قهوه</p>
+
+                <p>
+                    تجربه‌ای متفاوت از دنیای قهوه
+                </p>
+
             </div>
+
 
             <div class="footer-links">
+
                 <h3>دسترسی سریع</h3>
+
                 <a href="index.html">صفحه اصلی</a>
+
                 <a href="products.html">محصولات</a>
+
                 <a href="cart.html">سبد خرید</a>
+
                 <a href="orders.html">سفارش‌های من</a>
+
             </div>
 
+
             <div class="footer-contact">
+
                 <h3>ارتباط با ما</h3>
+
                 <p>ایمیل: info@darkroast.com</p>
+
                 <p>تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
+
             </div>
 
         </div>
 
+
         <div class="footer-bottom">
-            <p>© تمامی حقوق برای فروشگاه Dark Roast محفوظ است.</p>
+
+            <p>
+                © تمامی حقوق برای فروشگاه Dark Roast محفوظ است.
+            </p>
+
         </div>
 
     </footer>

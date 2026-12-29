@@ -1,118 +1,144 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 
 <head>
-    مشاهده محصول
-    </a>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>قهوه کلمبیا سوپریمو | Dark Roast</title>
+
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
     <!-- Header -->
-    <header>
-        <div class="logo">
-            <h2>☕ Dark Roast</h2>
-        </div>
+    <header class="site-header">
+        <div class="container header-content">
 
-        <nav>
-            <a href="index.html">صفحه اصلی</a>
-            <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید</a>
-            <a href="orders.html">سفارش‌های من</a>
-        </nav>
+            <div class="logo">
+                <h2>☕ Dark Roast</h2>
+            </div>
+
+            <nav class="main-nav">
+                <a href="index.html">صفحه اصلی</a>
+                <a href="products.html">محصولات</a>
+                <a href="cart.html">
+                    سبد خرید
+                    (<span id="cart-count">0</span>)
+                </a>
+                <a href="orders.html">سفارش‌های من</a>
+            </nav>
+
+        </div>
     </header>
+
 
     <main>
 
         <!-- Product Details -->
         <section class="product-details">
 
-    <div class="product-details-image">
-        <img
-            src="images/colombia.jpg"
-            alt="قهوه کلمبیا سوپریمو"
-        >
-    </div>
+            <div class="product-details-image">
 
-    <div class="product-details-info">
+                <img
+                    src="images/colombia.jpg"
+                    alt="قهوه کلمبیا سوپریمو"
+                >
 
-        <h1>قهوه کلمبیا سوپریمو</h1>
+            </div>
 
-        <p class="product-category">
-            دسته‌بندی: قهوه دانه
-        </p>
 
-        <p class="product-description">
-            قهوه کلمبیا سوپریمو با طعمی متعادل،
-            عطر دلپذیر و اسیدیته ملایم، انتخابی مناسب
-            برای علاقه‌مندان به قهوه‌های خوش‌طعم است.
-        </p>
+            <div class="product-details-info">
 
-        <p>وزن: ۲۵۰ گرم</p>
-        <p>درجه رست: متوسط</p>
-        <p>خاستگاه: کلمبیا</p>
+                <h1>قهوه کلمبیا سوپریمو</h1>
 
-        <h2 class="product-price">
-            ۳۹۰٬۰۰۰ تومان
-        </h2>
+                <p class="product-category">
+                    دسته‌بندی: قهوه دانه
+                </p>
 
-        <a href="cart.html" class="hero-button">
-            افزودن به سبد خرید
-        </a>
+                <p class="product-description">
+                    قهوه کلمبیا سوپریمو با طعمی متعادل،
+                    عطر دلپذیر و اسیدیته ملایم، انتخابی مناسب
+                    برای علاقه‌مندان به قهوه‌های خوش‌طعم است.
+                </p>
 
-    </div>
+                <p>وزن: ۲۵۰ گرم</p>
 
+                <p>درجه رست: متوسط</p>
+
+                <p>خاستگاه: کلمبیا</p>
+
+                <h2 class="product-price">
+                    ۳۹۰٬۰۰۰ تومان
+                </h2>
+
+                <button
+                    type="button"
+                    class="hero-button add-to-cart"
+                    data-id="colombia"
+                    data-name="قهوه کلمبیا سوپریمو"
+                    data-price="390000"
+                    data-image="images/colombia.jpg"
+                >
+                    افزودن به سبد خرید
+                </button>
+
+            </div>
 
         </section>
 
+
         <!-- Product Specifications -->
-        <!-- Product Specifications -->
-<section class="product-specifications">
+        <section class="product-specifications">
 
-    <h2>مشخصات محصول</h2>
+            <h2>مشخصات محصول</h2>
 
-    <table>
-        <tr>
-            <th>ویژگی</th>
-            <th>مشخصات</th>
-        </tr>
+            <table>
 
-        <tr>
-            <td>نام محصول</td>
-            <td>کلمبیا سوپریمو</td>
-        </tr>
+                <tr>
+                    <th>ویژگی</th>
+                    <th>مشخصات</th>
+                </tr>
 
-        <tr>
-            <td>وزن</td>
-            <td>۲۵۰ گرم</td>
-        </tr>
+                <tr>
+                    <td>نام محصول</td>
+                    <td>قهوه کلمبیا سوپریمو</td>
+                </tr>
 
-        <tr>
-            <td>خاستگاه</td>
-            <td>کلمبیا</td>
-        </tr>
+                <tr>
+                    <td>وزن</td>
+                    <td>۲۵۰ گرم</td>
+                </tr>
 
-        <tr>
-            <td>درجه رست</td>
-            <td>متوسط</td>
-        </tr>
+                <tr>
+                    <td>خاستگاه</td>
+                    <td>کلمبیا</td>
+                </tr>
 
-        <tr>
-            <td>نوع محصول</td>
-            <td>قهوه دانه</td>
-        </tr>
-    </table>
+                <tr>
+                    <td>درجه رست</td>
+                    <td>متوسط</td>
+                </tr>
 
-</section>
+                <tr>
+                    <td>نوع محصول</td>
+                    <td>قهوه دانه</td>
+                </tr>
 
-<!-- Related Products -->
-<section class="related-products">
+                <tr>
+                    <td>قیمت</td>
+                    <td>۳۹۰٬۰۰۰ تومان</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- Related Products -->
+        <section class="related-products">
 
             <h2>محصولات مشابه</h2>
 
@@ -121,19 +147,22 @@
                 <article class="product-card">
 
                     <img
-                        src="images/colombia.jpg"
-                        alt="قهوه کلمبیا سوپریمو"
+                        src="images/ethiopia.jpg.png"
+                        alt="قهوه اتیوپی یرگاچف"
                     >
 
-                    <h3>کلمبیا سوپریمو</h3>
-                    <p>۲۵۰ گرم | رست متوسط</p>
-                    <p>۳۹۰٬۰۰۰ تومان</p>
+                    <h3>قهوه اتیوپی یرگاچف</h3>
 
-                    <a href="products.html">
-                        مشاهده محصولات
+                    <p>۲۵۰ گرم | رست متوسط</p>
+
+                    <p>۴۲۰٬۰۰۰ تومان</p>
+
+                    <a href="ethiopia-details.html">
+                        مشاهده محصول
                     </a>
 
                 </article>
+
 
                 <article class="product-card">
 
@@ -143,11 +172,13 @@
                     >
 
                     <h3>اسپرسو کلاسیک</h3>
+
                     <p>۱ کیلوگرم | رست تیره</p>
+
                     <p>۱٬۱۵۰٬۰۰۰ تومان</p>
 
-                    <a href="products.html">
-                        مشاهده محصولات
+                    <a href="classic-espresso-details.html">
+                        مشاهده محصول
                     </a>
 
                 </article>
@@ -158,34 +189,57 @@
 
     </main>
 
+
     <!-- Footer -->
-    <footer>
+    <footer class="site-footer">
 
         <div class="footer-content">
 
             <div class="footer-logo">
+
                 <h2>☕ Dark Roast</h2>
-                <p>تجربه‌ای متفاوت از دنیای قهوه</p>
+
+                <p>
+                    تجربه‌ای متفاوت از دنیای قهوه
+                </p>
+
             </div>
+
 
             <div class="footer-links">
+
                 <h3>دسترسی سریع</h3>
+
                 <a href="index.html">صفحه اصلی</a>
+
                 <a href="products.html">محصولات</a>
+
                 <a href="cart.html">سبد خرید</a>
+
                 <a href="orders.html">سفارش‌های من</a>
+
             </div>
 
+
             <div class="footer-contact">
+
                 <h3>ارتباط با ما</h3>
+
                 <p>ایمیل: info@darkroast.com</p>
+
                 <p>تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
+
             </div>
 
         </div>
 
+
         <div class="footer-bottom">
-            <p>© تمامی حقوق برای فروشگاه Dark Roast محفوظ است.</p>
+
+            <p>
+                © تمامی حقوق برای فروشگاه Dark Roast محفوظ است.
+            </p>
+
         </div>
 
     </footer>

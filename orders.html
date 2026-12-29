@@ -1,117 +1,126 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>سفارش‌های من | Dark Roast</title>
+
     <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
 </head>
+
 <body>
 
-<header>
-    <div class="logo">
-        <h2>☕ Dark Roast</h2>
-    </div>
+    <!-- Header -->
+    <header class="site-header">
 
-    <nav>
-        <a href="index.html">صفحه اصلی</a>
-        <a href="products.html">محصولات</a>
-        <a href="cart.html">سبد خرید</a>
-        <a href="orders.html">سفارش‌های من</a>
-    </nav>
-</header>
+        <div class="container header-content">
 
-<main>
-    <section class="orders-page">
+            <a href="index.html" class="logo">
+                <span>☕</span>
+                Dark Roast
+            </a>
 
-        <div class="order-success">
-            <div class="success-icon">✓</div>
-            <h1>سفارش شما ثبت شد!</h1>
+            <nav class="main-nav">
+
+                <a href="index.html">خانه</a>
+
+                <a href="products.html">محصولات</a>
+
+                <a href="orders.html" class="active">
+                    سفارش‌های من
+                </a>
+
+                <a href="cart.html">
+                    سبد خرید
+                    (<span id="cart-count">0</span>)
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main -->
+    <main class="container">
+
+        <section class="page-header">
+
+            <h1>سفارش‌های من</h1>
+
             <p>
-                از خرید شما از فروشگاه Dark Roast سپاسگزاریم.
+                مشاهده سفارش‌های ثبت‌شده در فروشگاه Dark Roast
             </p>
-        </div>
 
-        <div class="order-details">
-            <h2>جزئیات سفارش</h2>
+        </section>
 
-            <div class="order-info-row">
-                <span>شماره سفارش:</span>
-                <strong>DR-1025</strong>
+
+        <!-- Latest Order -->
+        <section class="orders-section">
+
+            <div id="latest-order-container">
+
+                <!-- Latest order will be displayed here -->
+
             </div>
 
-            <div class="order-info-row">
-                <span>وضعیت سفارش:</span>
-                <strong class="order-status">در انتظار پردازش</strong>
-            </div>
 
-            <div class="order-info-row">
-                <span>تعداد محصولات:</span>
-                <strong>۲ محصول</strong>
-            </div>
+            <!-- Empty Orders -->
+            <div class="orders-empty" id="orders-empty" hidden>
 
-            <div class="order-info-row">
-                <span>مبلغ کل:</span>
-                <strong>۸۱۰٬۰۰۰ تومان</strong>
-            </div>
-        </div>
-
-        <div class="ordered-products">
-            <h2>محصولات سفارش داده‌شده</h2>
-
-            <div class="ordered-product">
-                <div>
-                    <h3>قهوه اتیوپی یرگاچف</h3>
-                    <p>۲۵۰ گرم | تعداد: ۱</p>
+                <div class="empty-orders-icon">
+                    📦
                 </div>
-                <strong>۴۲۰٬۰۰۰ تومان</strong>
+
+                <h2>هنوز سفارشی ثبت نکرده‌اید</h2>
+
+                <p>
+                    پس از ثبت سفارش، اطلاعات آن در این قسمت نمایش داده می‌شود.
+                </p>
+
+                <a href="products.html" class="btn">
+                    مشاهده محصولات
+                </a>
+
             </div>
 
-            <div class="ordered-product">
-                <div>
-                    <h3>قهوه کلمبیا سوپریمو</h3>
-                    <p>۲۵۰ گرم | تعداد: ۱</p>
+
+            <!-- Order History -->
+            <section class="order-history-section" id="order-history-section">
+
+                <h2>تاریخچه سفارش‌ها</h2>
+
+                <div id="order-history">
+
+                    <!-- Previous orders will be displayed here -->
+
                 </div>
-                <strong>۳۹۰٬۰۰۰ تومان</strong>
-            </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>
+                © 2026 Dark Roast | تمامی حقوق محفوظ است.
+            </p>
+
         </div>
 
-        <a href="products.html" class="hero-button">
-            بازگشت به فروشگاه
-        </a>
-
-    </section>
-</main>
-
-<footer>
-    <div class="footer-content">
-
-        <div class="footer-logo">
-            <h2>☕ Dark Roast</h2>
-            <p>تجربه‌ای متفاوت از دنیای قهوه</p>
-        </div>
-
-        <div class="footer-links">
-            <h3>دسترسی سریع</h3>
-            <a href="index.html">صفحه اصلی</a>
-            <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید</a>
-            <a href="orders.html">سفارش‌های من</a>
-        </div>
-
-        <div class="footer-contact">
-            <h3>ارتباط با ما</h3>
-            <p>ایمیل: info@darkroast.com</p>
-            <p>تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
-        </div>
-
-    </div>
-
-    <div class="footer-bottom">
-        <p>© تمامی حقوق برای فروشگاه Dark Roast محفوظ است.</p>
-    </div>
-</footer>
+    </footer>
 
 </body>
+
 </html>

@@ -3,31 +3,29 @@
 <html lang="fa" dir="rtl">
 
 <head>
-    مشاهده محصول
-    </a>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>اسپرسو کلاسیک | Dark Roast</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
     <!-- Header -->
-    <header>
-        <div class="logo">
-            <h2>☕ Dark Roast</h2>
-        </div>
+    <header class="site-header">
+    <div class="container header-content">
+        <a href="index.html" class="logo">Dark Roast</a>
 
-        <nav>
-            <a href="index.html">صفحه اصلی</a>
+        <nav class="main-nav">
+            <a href="index.html">خانه</a>
             <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید</a>
-            <a href="orders.html">سفارش‌های من</a>
+            <a href="cart.html">سبد خرید <span id="cart-count">0</span></a>
         </nav>
-    </header>
+    </div>
+</header>
 
     <main>
 
@@ -63,9 +61,15 @@
             ۱٬۱۵۰٬۰۰۰ تومان
         </h2>
 
-        <a href="cart.html" class="hero-button">
-            افزودن به سبد خرید
-        </a>
+        <button
+    type="button"
+    class="hero-button add-to-cart"
+    data-id="classic-espresso"
+    data-name="اسپرسو کلاسیک"
+    data-price="1150000"
+    data-image="images/espresso.jpg">
+    افزودن به سبد خرید
+</button>
 
     </div>
 
@@ -166,7 +170,7 @@
                 <h3>دسترسی سریع</h3>
                 <a href="index.html">صفحه اصلی</a>
                 <a href="products.html">محصولات</a>
-                <a href="cart.html">سبد خرید</a>
+
                 <a href="orders.html">سفارش‌های من</a>
             </div>
 

@@ -1,83 +1,76 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 
 <head>
-    مشاهده محصول
-    </a>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>جزئیات محصول | Dark Roast</title>
+    <title>فرنچ پرس | Dark Roast</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header>
-        <div class="logo">
-            <h2>☕ Dark Roast</h2>
-        </div>
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">Dark Roast</a>
 
-        <nav>
-            <a href="index.html">صفحه اصلی</a>
-            <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید</a>
-            <a href="orders.html">سفارش‌های من</a>
-        </nav>
+            <nav class="main-nav">
+                <a href="index.html">خانه</a>
+                <a href="products.html">محصولات</a>
+                <a href="cart.html">سبد خرید <span id="cart-count">0</span></a>
+            </nav>
+        </div>
     </header>
 
     <main>
 
-        <!-- Product Details -->
         <section class="product-details">
-
-            <div class="product-details-image">
-                <img
-                    src="images/ethiopia.jpg.png"
-                    alt="قهوه اتیوپی یرگاچف"
-                >
-            </div>
 
             <div class="product-details-info">
 
-                <h1>قهوه اتیوپی یرگاچف</h1>
+                <h1>فرنچ پرس</h1>
 
                 <p class="product-category">
-                    دسته‌بندی: قهوه دانه
+                    دسته‌بندی: ابزار دم‌آوری قهوه
                 </p>
 
                 <p class="product-description">
-                    قهوه اتیوپی یرگاچف از قهوه‌های تک‌خاستگاه
-                    با عطر و طعم خاص است که تجربه‌ای متفاوت
-                    از نوشیدن قهوه را فراهم می‌کند.
+                    فرنچ پرس ابزاری ساده و کاربردی برای دم‌آوری
+                    قهوه است. با استفاده از این وسیله می‌توان
+                    قهوه‌ای خوش‌عطر و با بافت مناسب تهیه کرد.
+                    طراحی آن استفاده و شست‌وشو را آسان می‌کند.
                 </p>
 
-                <p>وزن: ۲۵۰ گرم</p>
-                <p>درجه رست: متوسط</p>
-                <p>خاستگاه: اتیوپی</p>
+                <p>ظرفیت: ۶۰۰ میلی‌لیتر</p>
+                <p>روش دم‌آوری: فرنچ پرس</p>
+                <p>جنس: شیشه و فلز</p>
 
                 <h2 class="product-price">
-                    ۴۲۰٬۰۰۰ تومان
+                    ۸۵۰٬۰۰۰ تومان
                 </h2>
 
-                <a href="cart.html" class="hero-button">
+                <button
+                    type="button"
+                    class="hero-button add-to-cart"
+                    data-id="french-press"
+                    data-name="فرنچ پرس"
+                    data-price="850000"
+                    data-image="">
                     افزودن به سبد خرید
-                </a>
+                </button>
 
             </div>
 
         </section>
 
-        <!-- Product Specifications -->
         <section class="product-specifications">
 
             <h2>مشخصات محصول</h2>
 
             <table>
-
                 <tr>
                     <th>ویژگی</th>
                     <th>مشخصات</th>
@@ -85,34 +78,32 @@
 
                 <tr>
                     <td>نام محصول</td>
-                    <td>اتیوپی یرگاچف</td>
+                    <td>فرنچ پرس</td>
                 </tr>
 
                 <tr>
-                    <td>وزن</td>
-                    <td>۲۵۰ گرم</td>
+                    <td>ظرفیت</td>
+                    <td>۶۰۰ میلی‌لیتر</td>
                 </tr>
 
                 <tr>
-                    <td>خاستگاه</td>
-                    <td>اتیوپی</td>
+                    <td>روش دم‌آوری</td>
+                    <td>فرنچ پرس</td>
                 </tr>
 
                 <tr>
-                    <td>درجه رست</td>
-                    <td>متوسط</td>
+                    <td>جنس</td>
+                    <td>شیشه و فلز</td>
                 </tr>
 
                 <tr>
                     <td>نوع محصول</td>
-                    <td>قهوه دانه</td>
+                    <td>ابزار دم‌آوری قهوه</td>
                 </tr>
-
             </table>
 
         </section>
 
-        <!-- Related Products -->
         <section class="related-products">
 
             <h2>محصولات مشابه</h2>
@@ -120,37 +111,25 @@
             <div class="product-list">
 
                 <article class="product-card">
+                    <h3>قهوه فرنچ پرس</h3>
+                    <p>۲۵۰ گرم | آسیاب درشت</p>
+                    <p>۲۹۰٬۰۰۰ تومان</p>
 
-                    <img
-                        src="images/colombia.jpg"
-                        alt="قهوه کلمبیا سوپریمو"
-                    >
-
-                    <h3>کلمبیا سوپریمو</h3>
-                    <p>۲۵۰ گرم | رست متوسط</p>
-                    <p>۳۹۰٬۰۰۰ تومان</p>
-
-                    <a href="products.html">
-                        مشاهده محصولات
+                    <a href="french-press-coffee-details.html">
+                        مشاهده محصول
                     </a>
-
                 </article>
 
                 <article class="product-card">
+                    <img src="images/colombia.jpg" alt="قهوه کلمبیا سوپریمو">
 
-                    <img
-                        src="images/espresso.jpg"
-                        alt="قهوه اسپرسو کلاسیک"
-                    >
+                    <h3>قهوه کلمبیا سوپریمو</h3>
+                    <p>۲۵۰ گرم | رست متوسط</p>
+                    <p>۳۹۰٬۰۰۰ تومان</p>
 
-                    <h3>اسپرسو کلاسیک</h3>
-                    <p>۱ کیلوگرم | رست تیره</p>
-                    <p>۱٬۱۵۰٬۰۰۰ تومان</p>
-
-                    <a href="products.html">
-                        مشاهده محصولات
+                    <a href="colombia-details.html">
+                        مشاهده محصول
                     </a>
-
                 </article>
 
             </div>
@@ -159,9 +138,7 @@
 
     </main>
 
-    <!-- Footer -->
     <footer>
-
         <div class="footer-content">
 
             <div class="footer-logo">
@@ -188,7 +165,6 @@
         <div class="footer-bottom">
             <p>© تمامی حقوق برای فروشگاه Dark Roast محفوظ است.</p>
         </div>
-
     </footer>
 
 </body>

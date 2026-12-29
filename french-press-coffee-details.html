@@ -1,105 +1,109 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 
 <head>
-    مشاهده محصول
-    </a>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>فرنچ پرس | Dark Roast</title>
+    <title>قهوه فرنچ پرس | Dark Roast</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header>
-        <div class="logo">
-            <h2>☕ Dark Roast</h2>
-        </div>
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">Dark Roast</a>
 
-        <nav>
-            <a href="index.html">صفحه اصلی</a>
-            <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید</a>
-            <a href="orders.html">سفارش‌های من</a>
-        </nav>
+            <nav class="main-nav">
+                <a href="index.html">خانه</a>
+                <a href="products.html">محصولات</a>
+                <a href="cart.html">سبد خرید <span id="cart-count">0</span></a>
+            </nav>
+        </div>
     </header>
 
     <main>
 
-        <!-- Product Details -->
-       <section class="product-details">
+        <section class="product-details">
 
-    <div class="product-details-image">
-        <img
-            src="images/french-press.jpg"
-            alt="فرنچ پرس ۶۰۰ میلی‌لیتری"
-        >
-    </div>
+            <div class="product-details-info">
 
-    <div class="product-details-info">
+                <h1>قهوه فرنچ پرس</h1>
 
-        <h1>فرنچ پرس</h1>
+                <p class="product-category">
+                    دسته‌بندی: قهوه آسیاب‌شده
+                </p>
 
-        <p class="product-category">
-            دسته‌بندی: ابزار دم‌آوری قهوه
-        </p>
+                <p class="product-description">
+                    قهوه فرنچ پرس با درجه آسیاب درشت،
+                    انتخابی مناسب برای تهیه قهوه با استفاده
+                    از فرنچ پرس است. این قهوه تجربه‌ای خوش‌عطر
+                    و متعادل از دم‌آوری قهوه را فراهم می‌کند.
+                </p>
 
-        <p class="product-description">
-            فرنچ پرس ابزاری ساده و کاربردی برای دم‌آوری
-            قهوه است. با استفاده از این وسیله می‌توان
-            قهوه‌ای خوش‌عطر و با بافت مناسب تهیه کرد.
-            طراحی آن استفاده و شست‌وشو را آسان می‌کند.
-        </p>
+                <p>وزن: ۲۵۰ گرم</p>
+                <p>درجه آسیاب: درشت</p>
+                <p>روش دم‌آوری پیشنهادی: فرنچ پرس</p>
 
-        <p>ظرفیت: ۶۰۰ میلی‌لیتر</p>
-        <p>روش دم‌آوری: فرنچ پرس</p>
-        <p>نوع محصول: ابزار دم‌آوری قهوه</p>
+                <h2 class="product-price">
+                    ۲۹۰٬۰۰۰ تومان
+                </h2>
 
-        <h2 class="product-price">
-            ۸۵۰٬۰۰۰ تومان
-        </h2>
+                <button
+                    type="button"
+                    class="hero-button add-to-cart"
+                    data-id="french-press-coffee"
+                    data-name="قهوه فرنچ پرس"
+                    data-price="290000"
+                    data-image="">
+                    افزودن به سبد خرید
+                </button>
 
-        <a href="cart.html" class="hero-button">
-            افزودن به سبد خرید
-        </a>
+            </div>
 
-    </div>
+        </section>
 
-</section>
+        <section class="product-specifications">
 
-        <!-- Product Specifications -->
-        <table>
-    <tr>
-        <th>ویژگی</th>
-        <th>مشخصات</th>
-    </tr>
+            <h2>مشخصات محصول</h2>
 
-    <tr>
-        <td>نام محصول</td>
-        <td>فرنچ پرس</td>
-    </tr>
+            <table>
+                <tr>
+                    <th>ویژگی</th>
+                    <th>مشخصات</th>
+                </tr>
 
-    <tr>
-        <td>ظرفیت</td>
-        <td>۶۰۰ میلی‌لیتر</td>
-    </tr>
+                <tr>
+                    <td>نام محصول</td>
+                    <td>قهوه فرنچ پرس</td>
+                </tr>
 
-    <tr>
-        <td>روش دم‌آوری</td>
-        <td>فرنچ پرس</td>
-    </tr>
+                <tr>
+                    <td>وزن</td>
+                    <td>۲۵۰ گرم</td>
+                </tr>
 
-    <tr>
-        <td>نوع محصول</td>
-        <td>ابزار دم‌آوری قهوه</td>
-    </tr>
-</table>
-        <!-- Related Products -->
+                <tr>
+                    <td>درجه آسیاب</td>
+                    <td>درشت</td>
+                </tr>
+
+                <tr>
+                    <td>روش دم‌آوری</td>
+                    <td>فرنچ پرس</td>
+                </tr>
+
+                <tr>
+                    <td>نوع محصول</td>
+                    <td>قهوه آسیاب‌شده</td>
+                </tr>
+            </table>
+
+        </section>
+
         <section class="related-products">
 
             <h2>محصولات مشابه</h2>
@@ -107,37 +111,27 @@
             <div class="product-list">
 
                 <article class="product-card">
+                    <img src="images/colombia.jpg" alt="قهوه کلمبیا سوپریمو">
 
-                    <img
-                        src="images/colombia.jpg"
-                        alt="قهوه کلمبیا سوپریمو"
-                    >
-
-                    <h3>کلمبیا سوپریمو</h3>
+                    <h3>قهوه کلمبیا سوپریمو</h3>
                     <p>۲۵۰ گرم | رست متوسط</p>
                     <p>۳۹۰٬۰۰۰ تومان</p>
 
-                    <a href="products.html">
-                        مشاهده محصولات
+                    <a href="colombia-details.html">
+                        مشاهده محصول
                     </a>
-
                 </article>
 
                 <article class="product-card">
+                    <img src="images/ethiopia.jpg.png" alt="قهوه اتیوپی یرگاچف">
 
-                    <img
-                        src="images/espresso.jpg"
-                        alt="قهوه اسپرسو کلاسیک"
-                    >
+                    <h3>قهوه اتیوپی یرگاچف</h3>
+                    <p>۲۵۰ گرم | رست متوسط</p>
+                    <p>۴۲۰٬۰۰۰ تومان</p>
 
-                    <h3>اسپرسو کلاسیک</h3>
-                    <p>۱ کیلوگرم | رست تیره</p>
-                    <p>۱٬۱۵۰٬۰۰۰ تومان</p>
-
-                    <a href="products.html">
-                        مشاهده محصولات
+                    <a href="ethiopia-details.html">
+                        مشاهده محصول
                     </a>
-
                 </article>
 
             </div>
@@ -146,9 +140,7 @@
 
     </main>
 
-    <!-- Footer -->
     <footer>
-
         <div class="footer-content">
 
             <div class="footer-logo">
@@ -175,7 +167,6 @@
         <div class="footer-bottom">
             <p>© تمامی حقوق برای فروشگاه Dark Roast محفوظ است.</p>
         </div>
-
     </footer>
 
 </body>
