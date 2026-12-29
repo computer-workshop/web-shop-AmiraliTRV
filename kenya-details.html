@@ -3,74 +3,78 @@
 <html lang="fa" dir="rtl">
 
 <head>
-    <a href="product-details.html">
-    مشاهده محصول
-    </a>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>جزئیات محصول | Dark Roast</title>
+    <title>قهوه کنیا AA | Dark Roast</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
     <!-- Header -->
-    <header>
-        <div class="logo">
-            <h2>☕ Dark Roast</h2>
-        </div>
+    <header class="site-header">
+    <div class="container header-content">
+        <a href="index.html" class="logo">Dark Roast</a>
 
-        <nav>
-            <a href="index.html">صفحه اصلی</a>
+        <nav class="main-nav">
+            <a href="index.html">خانه</a>
             <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید</a>
-            <a href="orders.html">سفارش‌های من</a>
+            <a href="cart.html">سبد خرید <span id="cart-count">0</span></a>
         </nav>
-    </header>
+    </div>
+</header>
 
     <main>
 
         <!-- Product Details -->
-        <section class="product-details">
+       <section class="product-details">
 
-            <div class="product-details-image">
-                <img
-                    src="images/ethiopia.jpg.png"
-                    alt="قهوه اتیوپی یرگاچف"
-                >
-            </div>
+    <div class="product-details-image">
+        <img
+            src="images/kenya-aa.jpg"
+            alt="قهوه کنیا AA"
+        >
+    </div>
 
-            <div class="product-details-info">
+    <div class="product-details-info">
 
-                <h1>قهوه اتیوپی یرگاچف</h1>
+        <h1>قهوه کنیا AA</h1>
 
-                <p class="product-category">
-                    دسته‌بندی: قهوه دانه
-                </p>
+        <p class="product-category">
+            دسته‌بندی: قهوه تخصصی و تک‌خاستگاه
+        </p>
 
-                <p class="product-description">
-                    قهوه اتیوپی یرگاچف از قهوه‌های تک‌خاستگاه
-                    با عطر و طعم خاص است که تجربه‌ای متفاوت
-                    از نوشیدن قهوه را فراهم می‌کند.
-                </p>
+        <p class="product-description">
+            قهوه کنیا AA از دانه‌های منتخب کشور کنیا تهیه
+            شده است. این قهوه با عطر میوه‌ای، اسیدیته
+            دلپذیر و طعمی پیچیده، تجربه‌ای متفاوت برای
+            علاقه‌مندان به قهوه تخصصی فراهم می‌کند.
+        </p>
 
-                <p>وزن: ۲۵۰ گرم</p>
-                <p>درجه رست: متوسط</p>
-                <p>خاستگاه: اتیوپی</p>
+        <p>وزن: ۲۵۰ گرم</p>
+        <p>نوع محصول: تک‌خاستگاه</p>
+        <p>خاستگاه: کنیا</p>
 
-                <h2 class="product-price">
-                    ۴۲۰٬۰۰۰ تومان
-                </h2>
+        <h2 class="product-price">
+            ۵۶۰٬۰۰۰ تومان
+        </h2>
 
-                <a href="cart.html" class="hero-button">
-                    افزودن به سبد خرید
-                </a>
+        <button
+    type="button"
+    class="hero-button add-to-cart"
+    data-id="kenya"
+    data-name="قهوه کنیا AA"
+    data-price="560000"
+    data-image="">
+    افزودن به سبد خرید
+</button>
 
-            </div>
+    </div>
 
-        </section>
+</section>
 
         <!-- Product Specifications -->
         <section class="product-specifications">
@@ -78,38 +82,31 @@
             <h2>مشخصات محصول</h2>
 
             <table>
+    <tr>
+        <th>ویژگی</th>
+        <th>مشخصات</th>
+    </tr>
 
-                <tr>
-                    <th>ویژگی</th>
-                    <th>مشخصات</th>
-                </tr>
+    <tr>
+        <td>نام محصول</td>
+        <td>کنیا AA</td>
+    </tr>
 
-                <tr>
-                    <td>نام محصول</td>
-                    <td>اتیوپی یرگاچف</td>
-                </tr>
+    <tr>
+        <td>وزن</td>
+        <td>۲۵۰ گرم</td>
+    </tr>
 
-                <tr>
-                    <td>وزن</td>
-                    <td>۲۵۰ گرم</td>
-                </tr>
+    <tr>
+        <td>خاستگاه</td>
+        <td>کنیا</td>
+    </tr>
 
-                <tr>
-                    <td>خاستگاه</td>
-                    <td>اتیوپی</td>
-                </tr>
-
-                <tr>
-                    <td>درجه رست</td>
-                    <td>متوسط</td>
-                </tr>
-
-                <tr>
-                    <td>نوع محصول</td>
-                    <td>قهوه دانه</td>
-                </tr>
-
-            </table>
+    <tr>
+        <td>نوع محصول</td>
+        <td>قهوه تخصصی تک‌خاستگاه</td>
+    </tr>
+</table>
 
         </section>
 
@@ -174,7 +171,7 @@
                 <h3>دسترسی سریع</h3>
                 <a href="index.html">صفحه اصلی</a>
                 <a href="products.html">محصولات</a>
-                <a href="cart.html">سبد خرید</a>
+
                 <a href="orders.html">سفارش‌های من</a>
             </div>
 

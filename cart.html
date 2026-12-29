@@ -1,129 +1,171 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>سبد خرید | Dark Roast</title>
+
     <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
 </head>
+
 <body>
 
-<header>
-    <div class="logo">
-        <h2>☕ Dark Roast</h2>
-    </div>
+    <!-- Header -->
+    <header class="site-header">
 
-    <nav>
-        <a href="index.html">صفحه اصلی</a>
-        <a href="products.html">محصولات</a>
-        <a href="cart.html">سبد خرید</a>
-        <a href="orders.html">سفارش‌های من</a>
-    </nav>
-</header>
+        <div class="container header-content">
 
-<main>
-    <section class="cart-page">
-        <h1>سبد خرید شما</h1>
-        <p class="cart-description">
-            محصولات انتخاب‌شده برای خرید را در این بخش مشاهده می‌کنید.
-        </p>
-
-        <div class="cart-items">
-
-            <div class="cart-item">
-                <div class="cart-item-image">
-                    <img src="images/ethiopia.jpg.png"
-                         alt="قهوه اتیوپی یرگاچف">
-                </div>
-
-                <div class="cart-item-info">
-                    <h2>قهوه اتیوپی یرگاچف</h2>
-                    <p>وزن: ۲۵۰ گرم</p>
-                    <p>درجه رست: متوسط</p>
-                    <p class="cart-item-price">۴۲۰٬۰۰۰ تومان</p>
-                    <p>تعداد: ۱</p>
-                </div>
-
-                <a href="products.html" class="remove-item">
-                    حذف محصول
-                </a>
-            </div>
-
-            <div class="cart-item">
-                <div class="cart-item-image">
-                    <img src="images/colombia.jpg"
-                         alt="قهوه کلمبیا سوپریمو">
-                </div>
-
-                <div class="cart-item-info">
-                    <h2>قهوه کلمبیا سوپریمو</h2>
-                    <p>وزن: ۲۵۰ گرم</p>
-                    <p>درجه رست: متوسط</p>
-                    <p class="cart-item-price">۳۹۰٬۰۰۰ تومان</p>
-                    <p>تعداد: ۱</p>
-                </div>
-
-                <a href="products.html" class="remove-item">
-                    حذف محصول
-                </a>
-            </div>
-
-        </div>
-
-        <div class="cart-summary">
-            <h2>خلاصه سفارش</h2>
-
-            <div class="summary-row">
-                <span>جمع محصولات:</span>
-                <span>۸۱۰٬۰۰۰ تومان</span>
-            </div>
-
-            <div class="summary-row">
-                <span>هزینه ارسال:</span>
-                <span>رایگان</span>
-            </div>
-
-            <div class="summary-total">
-                <span>مبلغ قابل پرداخت:</span>
-                <span>۸۱۰٬۰۰۰ تومان</span>
-            </div>
-
-            <a href="checkout.html" class="hero-button">
-                ادامه و ثبت سفارش
+            <a href="index.html" class="logo">
+                <span>☕</span>
+                Dark Roast
             </a>
-        </div>
-    </section>
-</main>
 
-<footer>
-    <div class="footer-content">
+            <nav class="main-nav">
 
-        <div class="footer-logo">
-            <h2>☕ Dark Roast</h2>
-            <p>تجربه‌ای متفاوت از دنیای قهوه</p>
-        </div>
+                <a href="index.html">خانه</a>
+                <a href="products.html">محصولات</a>
+                <a href="orders.html">سفارش‌های من</a>
 
-        <div class="footer-links">
-            <h3>دسترسی سریع</h3>
-            <a href="index.html">صفحه اصلی</a>
-            <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید</a>
-            <a href="orders.html">سفارش‌های من</a>
+                <a href="cart.html" class="active">
+                    سبد خرید
+                    (<span id="cart-count">0</span>)
+                </a>
+
+            </nav>
+
         </div>
 
-        <div class="footer-contact">
-            <h3>ارتباط با ما</h3>
-            <p>ایمیل: info@darkroast.com</p>
-            <p>تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
+    </header>
+
+
+    <!-- Main -->
+    <main class="container">
+
+        <section class="page-header">
+
+            <h1>سبد خرید</h1>
+
+            <p>
+                محصولات انتخاب‌شده توسط شما
+            </p>
+
+        </section>
+
+
+        <section class="cart-section">
+
+            <div class="cart-content">
+
+                <!-- Cart Items -->
+                <div class="cart-items" id="cart-items">
+
+                    <!-- Products will be added by JavaScript -->
+
+                </div>
+
+
+                <!-- Empty Cart -->
+                <div class="cart-empty" id="cart-empty" hidden>
+
+                    <div class="empty-cart-icon">
+                        🛒
+                    </div>
+
+                    <h2>سبد خرید شما خالی است</h2>
+
+                    <p>
+                        هنوز محصولی به سبد خرید خود اضافه نکرده‌اید.
+                    </p>
+
+                    <a href="products.html" class="btn">
+                        مشاهده محصولات
+                    </a>
+
+                </div>
+
+
+                <!-- Cart Summary -->
+                <aside class="cart-summary">
+
+                    <h2>خلاصه سفارش</h2>
+
+                    <div class="summary-row">
+
+                        <span>تعداد محصولات:</span>
+
+                        <span id="cart-summary-count">۰</span>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>جمع محصولات:</span>
+
+                        <span id="cart-subtotal">۰ تومان</span>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>هزینه ارسال:</span>
+
+                        <span id="cart-shipping">رایگان</span>
+
+                    </div>
+
+
+                    <div class="summary-row summary-total">
+
+                        <span>مبلغ قابل پرداخت:</span>
+
+                        <strong id="cart-total">
+                            ۰ تومان
+                        </strong>
+
+                    </div>
+
+
+                    <a
+                        href="checkout.html"
+                        class="btn checkout-btn"
+                        id="checkout-link"
+                    >
+                        ادامه فرایند خرید
+                    </a>
+
+
+                    <a href="products.html" class="continue-shopping">
+                        ادامه خرید
+                    </a>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>
+                © 2026 Dark Roast | تمامی حقوق محفوظ است.
+            </p>
+
         </div>
 
-    </div>
-
-    <div class="footer-bottom">
-        <p>© تمامی حقوق برای فروشگاه Dark Roast محفوظ است.</p>
-    </div>
-</footer>
+    </footer>
 
 </body>
+
 </html>

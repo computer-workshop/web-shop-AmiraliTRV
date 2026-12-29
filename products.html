@@ -1,14 +1,19 @@
+﻿```html
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>محصولات | Dark Roast</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
+
     <!-- Header -->
     <header>
         <div class="logo">
@@ -18,321 +23,556 @@
         <nav>
             <a href="index.html">صفحه اصلی</a>
             <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید</a>
+            <a href="cart.html">
+                سبد خرید
+                (<span id="cart-count">0</span>)
+            </a>
             <a href="orders.html">سفارش‌های من</a>
         </nav>
     </header>
 
     <main>
+
         <!-- Products Introduction -->
         <section class="products-intro">
+
             <h1>محصولات دارک رست</h1>
+
             <p>
                 مجموعه‌ای از قهوه‌های تخصصی و ابزارهای حرفه‌ای دم‌آوری
                 برای تجربه طعمی متفاوت.
             </p>
+
         </section>
-    
-    <!-- Product Categories -->
-    <section class="product-categories">
-        <h2>دسته‌بندی محصولات</h2>
-        <div class="category-list">
-            <a href="#whole-bean" class="category-item">
-                قهوه دانه
-            </a>
-            <a href="#ground-coffee" class="category-item">
-                قهوه آسیاب‌شده
-            </a>
-            <a href="#espresso" class="category-item">
-                اسپرسو
-            </a>
-            <a href="#specialty" class="category-item">
-                قهوه تخصصی
-            </a>
-            <a href="#mugs" class="category-item">
-                ماگ و فنجان
-            </a>
-            <a href="#brewing-tools" class="category-item">
-                ابزار دم‌آوری
-            </a>
+
+        <!-- Product Categories -->
+        <section class="product-categories">
+
+            <h2>دسته‌بندی محصولات</h2>
+
+            <div class="category-list">
+
+                <a href="#whole-bean" class="category-item">قهوه دانه</a>
+
+                <a href="#ground-coffee" class="category-item">قهوه آسیاب‌شده</a>
+
+                <a href="#espresso" class="category-item">اسپرسو</a>
+
+                <a href="#specialty" class="category-item">قهوه تخصصی</a>
+
+                <a href="#mugs" class="category-item">ماگ و فنجان</a>
+
+                <a href="#brewing-tools" class="category-item">ابزار دم‌آوری</a>
+
+            </div>
+
+        </section>
+
+        <!-- Search and Filters -->
+        <section class="product-search">
+
+            <h2>جست‌وجوی محصولات</h2>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="product-search"
+                    placeholder="نام محصول موردنظر را وارد کنید..."
+                >
+
+                <button type="button" id="search-button">
+                    جست‌وجو
+                </button>
+
+            </div>
+
+            <div class="product-filters">
+
+                <button type="button"
+                    class="filter-button active"
+                    data-category="all">
+                    همه محصولات
+                </button>
+
+                <button type="button"
+                    class="filter-button"
+                    data-category="whole-bean">
+                    قهوه دانه
+                </button>
+
+                <button type="button"
+                    class="filter-button"
+                    data-category="ground-coffee">
+                    قهوه آسیاب‌شده
+                </button>
+
+                <button type="button"
+                    class="filter-button"
+                    data-category="espresso">
+                    اسپرسو
+                </button>
+
+                <button type="button"
+                    class="filter-button"
+                    data-category="specialty">
+                    قهوه تخصصی
+                </button>
+
+                <button type="button"
+                    class="filter-button"
+                    data-category="mugs">
+                    ماگ و فنجان
+                </button>
+
+                <button type="button"
+                    class="filter-button"
+                    data-category="brewing-tools">
+                    ابزار دم‌آوری
+                </button>
+
+            </div>
+
+            <p id="search-message" aria-live="polite"></p>
+
+        </section>
+
+        <!-- All Products -->
+        <section class="products-section">
+
+            <h2>همه محصولات</h2>
+
+            <!-- Whole Bean Coffee -->
+            <div class="product-group" id="whole-bean">
+
+                <h3>قهوه دانه</h3>
+
+                <div class="product-list">
+
+                    <article class="product-card"
+                        data-category="whole-bean">
+
+                        <img src="images/ethiopia.jpg.png"
+                            alt="قهوه اتیوپی یرگاچف">
+
+                        <h3>اتیوپی یرگاچف</h3>
+
+                        <p>۲۵۰ گرم | رست متوسط</p>
+
+                        <p class="product-price">۴۲۰٬۰۰۰ تومان</p>
+
+                        <a href="ethiopia-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="ethiopia"
+                            data-name="اتیوپی یرگاچف"
+                            data-price="420000"
+                            data-image="images/ethiopia.jpg.png">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                    <article class="product-card"
+                        data-category="whole-bean">
+
+                        <img src="images/colombia.jpg"
+                            alt="قهوه کلمبیا سوپریمو">
+
+                        <h3>کلمبیا سوپریمو</h3>
+
+                        <p>۲۵۰ گرم | رست متوسط</p>
+
+                        <p class="product-price">۳۹۰٬۰۰۰ تومان</p>
+
+                        <a href="colombia-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="colombia"
+                            data-name="کلمبیا سوپریمو"
+                            data-price="390000"
+                            data-image="images/colombia.jpg">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+            <!-- Ground Coffee -->
+            <div class="product-group" id="ground-coffee">
+
+                <h3>قهوه آسیاب‌شده</h3>
+
+                <div class="product-list">
+
+                    <article class="product-card"
+                        data-category="ground-coffee">
+
+                        <img src="images/morning-blend.jpg"
+                            alt="قهوه بلند صبحگاهی">
+
+                        <h3>بلند صبحگاهی</h3>
+
+                        <p>۲۵۰ گرم | آسیاب متوسط</p>
+
+                        <p class="product-price">۳۱۰٬۰۰۰ تومان</p>
+
+                        <a href="morning-blend-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="morning-blend"
+                            data-name="بلند صبحگاهی"
+                            data-price="310000"
+                            data-image="images/morning-blend.jpg">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                    <article class="product-card"
+                        data-category="ground-coffee">
+
+                        <img src="images/french-press-coffee.jpg"
+                            alt="قهوه مخصوص فرنچ پرس">
+
+                        <h3>قهوه فرنچ پرس</h3>
+
+                        <p>۲۵۰ گرم | آسیاب درشت</p>
+
+                        <p class="product-price">۲۹۰٬۰۰۰ تومان</p>
+
+                        <a href="french-press-coffee-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="french-press-coffee"
+                            data-name="قهوه فرنچ پرس"
+                            data-price="290000"
+                            data-image="images/french-press-coffee.jpg">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+            <!-- Espresso -->
+            <div class="product-group" id="espresso">
+
+                <h3>اسپرسو</h3>
+
+                <div class="product-list">
+
+                    <article class="product-card"
+                        data-category="espresso">
+
+                        <img src="images/espresso.jpg"
+                            alt="قهوه اسپرسو کلاسیک">
+
+                        <h3>اسپرسو کلاسیک</h3>
+
+                        <p>۱ کیلوگرم | رست تیره</p>
+
+                        <p class="product-price">۱٬۱۵۰٬۰۰۰ تومان</p>
+
+                        <a href="classic-espresso-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="classic-espresso"
+                            data-name="اسپرسو کلاسیک"
+                            data-price="1150000"
+                            data-image="images/espresso.jpg">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                    <article class="product-card"
+                        data-category="espresso">
+
+                        <img src="images/dark-espresso.jpg"
+                            alt="قهوه اسپرسو دارک">
+
+                        <h3>اسپرسو دارک</h3>
+
+                        <p>۵۰۰ گرم | رست تیره</p>
+
+                        <p class="product-price">۶۲۰٬۰۰۰ تومان</p>
+
+                        <a href="dark-espresso-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="dark-espresso"
+                            data-name="اسپرسو دارک"
+                            data-price="620000"
+                            data-image="images/dark-espresso.jpg">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+            <!-- Specialty Coffee -->
+            <div class="product-group" id="specialty">
+
+                <h3>قهوه تخصصی و تک‌خاستگاه</h3>
+
+                <div class="product-list">
+
+                    <article class="product-card"
+                        data-category="specialty">
+
+                        <img src="images/kenya-aa.jpg"
+                            alt="قهوه کنیا AA">
+
+                        <h3>کنیا AA</h3>
+
+                        <p>۲۵۰ گرم | تک‌خاستگاه</p>
+
+                        <p class="product-price">۵۶۰٬۰۰۰ تومان</p>
+
+                        <a href="kenya-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="kenya-aa"
+                            data-name="کنیا AA"
+                            data-price="560000"
+                            data-image="images/kenya-aa.jpg">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                    <article class="product-card"
+                        data-category="specialty">
+
+                        <img src="images/panama-geisha.jpg"
+                            alt="قهوه پاناما گیشا">
+
+                        <h3>پاناما گیشا</h3>
+
+                        <p>۱۰۰ گرم | قهوه تخصصی</p>
+
+                        <p class="product-price">۱٬۲۰۰٬۰۰۰ تومان</p>
+
+                        <a href="panama-geisha-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="panama-geisha"
+                            data-name="پاناما گیشا"
+                            data-price="1200000"
+                            data-image="images/panama-geisha.jpg">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+            <!-- Mugs and Cups -->
+            <div class="product-group" id="mugs">
+
+                <h3>ماگ و فنجان</h3>
+
+                <div class="product-list">
+
+                    <article class="product-card"
+                        data-category="mugs">
+
+                        <img src="images/dark-mug.jpg"
+                            alt="ماگ سرامیکی دارک">
+
+                        <h3>ماگ سرامیکی دارک</h3>
+
+                        <p>۳۵۰ میلی‌لیتر | سرامیکی</p>
+
+                        <p class="product-price">۲۸۰٬۰۰۰ تومان</p>
+
+                        <a href="dark-mug-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="dark-mug"
+                            data-name="ماگ سرامیکی دارک"
+                            data-price="280000"
+                            data-image="images/dark-mug.jpg">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                    <article class="product-card"
+                        data-category="mugs">
+
+                        <img src="images/espresso-cups.jpg"
+                            alt="ست فنجان اسپرسو">
+
+                        <h3>ست فنجان اسپرسو</h3>
+
+                        <p>دو عددی | سرامیکی</p>
+
+                        <p class="product-price">۴۲۰٬۰۰۰ تومان</p>
+
+                        <a href="espresso-cups-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="espresso-cups"
+                            data-name="ست فنجان اسپرسو"
+                            data-price="420000"
+                            data-image="images/espresso-cups.jpg">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+            <!-- Brewing Tools -->
+            <div class="product-group" id="brewing-tools">
+
+                <h3>ابزار دم‌آوری</h3>
+
+                <div class="product-list">
+
+                    <article class="product-card"
+                        data-category="brewing-tools">
+
+                        <img src="images/v60-dripper.jpg"
+                            alt="دریپر V60">
+
+                        <h3>دریپر V60</h3>
+
+                        <p>سرامیکی | سایز 02</p>
+
+                        <p class="product-price">۳۵۰٬۰۰۰ تومان</p>
+
+                        <a href="v60-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="v60"
+                            data-name="دریپر V60"
+                            data-price="350000"
+                            data-image="images/v60-dripper.jpg">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                    <article class="product-card"
+                        data-category="brewing-tools">
+
+                        <img src="images/french-press.jpg"
+                            alt="فرنچ پرس">
+
+                        <h3>فرنچ پرس</h3>
+
+                        <p>۶۰۰ میلی‌لیتر</p>
+
+                        <p class="product-price">۸۵۰٬۰۰۰ تومان</p>
+
+                        <a href="french-press-details.html">
+                            مشاهده محصول
+                        </a>
+
+                        <button type="button"
+                            class="add-to-cart"
+                            data-id="french-press"
+                            data-name="فرنچ پرس"
+                            data-price="850000"
+                            data-image="images/french-press.jpg">
+                            افزودن به سبد خرید
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-logo">
+                <h2>☕ Dark Roast</h2>
+                <p>تجربه‌ای متفاوت از دنیای قهوه</p>
+            </div>
+
+            <div class="footer-links">
+
+                <h3>دسترسی سریع</h3>
+
+                <a href="index.html">صفحه اصلی</a>
+                <a href="products.html">محصولات</a>
+                <a href="cart.html">سبد خرید</a>
+                <a href="orders.html">سفارش‌های من</a>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>ارتباط با ما</h3>
+
+                <p>ایمیل: amiraliousia@gmail.com</p>
+
+            </div>
+
         </div>
-    </section>
 
-<!-- Product Search and Filters -->
-<section class="product-search">
-
-    <h2>جست‌وجوی محصولات</h2>
-
-    <div class="search-box">
-        <input
-            type="text"
-            placeholder="نام محصول موردنظر را وارد کنید..."
-        >
-
-        <button type="button">جست‌وجو</button>
-    </div>
-
-    <div class="product-filters">
-        <button type="button">همه محصولات</button>
-        <button type="button">قهوه دانه</button>
-        <button type="button">قهوه آسیاب‌شده</button>
-        <button type="button">اسپرسو</button>
-        <button type="button">قهوه تخصصی</button>
-        <button type="button">ماگ و فنجان</button>
-        <button type="button">ابزار دم‌آوری</button>
-    </div>
-
-</section>
-
-<!-- Products -->
-<section class="products-section">
-
-    <h2>همه محصولات</h2>
-
-    <!-- Whole Bean Coffee -->
-    <div class="product-group" id="whole-bean">
-        <h3>قهوه دانه</h3>
-
-        <div class="product-list">
-
-            <article class="product-card">
-                <img src="images/ethiopia.jpg.png"
-                     alt="قهوه اتیوپی یرگاچف">
-
-                <h3>اتیوپی یرگاچف</h3>
-                <p>۲۵۰ گرم | رست متوسط</p>
-                <p>۴۲۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-            <article class="product-card">
-                <img src="images/colombia.jpg"
-                     alt="قهوه کلمبیا سوپریمو">
-
-                <h3>کلمبیا سوپریمو</h3>
-                <p>۲۵۰ گرم | رست متوسط</p>
-                <p>۳۹۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-        </div>
-    </div>
-
-    <!-- Ground Coffee -->
-    <div class="product-group" id="ground-coffee">
-        <h3>قهوه آسیاب‌شده</h3>
-
-        <div class="product-list">
-
-            <article class="product-card">
-                <img src="images/morning-blend.jpg"
-                     alt="قهوه بلند صبحگاهی">
-
-                <h3>بلند صبحگاهی</h3>
-                <p>۲۵۰ گرم | آسیاب متوسط</p>
-                <p>۳۱۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-            <article class="product-card">
-                <img src="images/french-press-coffee.jpg"
-                     alt="قهوه مخصوص فرنچ پرس">
-
-                <h3>قهوه فرنچ پرس</h3>
-                <p>۲۵۰ گرم | آسیاب درشت</p>
-                <p>۲۹۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-        </div>
-    </div>
-
-    <!-- Espresso -->
-    <div class="product-group" id="espresso">
-        <h3>اسپرسو</h3>
-
-        <div class="product-list">
-
-            <article class="product-card">
-                <img src="images/espresso.jpg"
-                     alt="قهوه اسپرسو کلاسیک">
-
-                <h3>اسپرسو کلاسیک</h3>
-                <p>۱ کیلوگرم | رست تیره</p>
-                <p>۱٬۱۵۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-            <article class="product-card">
-                <img src="images/dark-espresso.jpg"
-                     alt="قهوه اسپرسو دارک">
-
-                <h3>اسپرسو دارک</h3>
-                <p>۵۰۰ گرم | رست تیره</p>
-                <p>۶۲۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-        </div>
-    </div>
-
-    <!-- Specialty Coffee -->
-    <div class="product-group" id="specialty">
-        <h3>قهوه تخصصی و تک‌خاستگاه</h3>
-
-        <div class="product-list">
-
-            <article class="product-card">
-                <img src="images/kenya-aa.jpg"
-                     alt="قهوه کنیا AA">
-
-                <h3>کنیا AA</h3>
-                <p>۲۵۰ گرم | تک‌خاستگاه</p>
-                <p>۵۶۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-            <article class="product-card">
-                <img src="images/panama-geisha.jpg"
-                     alt="قهوه پاناما گیشا">
-
-                <h3>پاناما گیشا</h3>
-                <p>۱۰۰ گرم | قهوه تخصصی</p>
-                <p>۱٬۲۰۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-        </div>
-    </div>
-
-    <!-- Mugs and Cups -->
-    <div class="product-group" id="mugs">
-        <h3>ماگ و فنجان</h3>
-
-        <div class="product-list">
-
-            <article class="product-card">
-                <img src="images/dark-mug.jpg"
-                     alt="ماگ سرامیکی دارک">
-
-                <h3>ماگ سرامیکی دارک</h3>
-                <p>۳۵۰ میلی‌لیتر | سرامیکی</p>
-                <p>۲۸۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-            <article class="product-card">
-                <img src="images/espresso-cups.jpg"
-                     alt="ست فنجان اسپرسو">
-
-                <h3>ست فنجان اسپرسو</h3>
-                <p>دو عددی | سرامیکی</p>
-                <p>۴۲۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-        </div>
-    </div>
-
-    <!-- Brewing Tools -->
-    <div class="product-group" id="brewing-tools">
-        <h3>ابزار دم‌آوری</h3>
-
-        <div class="product-list">
-
-            <article class="product-card">
-                <img src="images/v60-dripper.jpg"
-                     alt="دریپر V60">
-
-                <h3>دریپر V60</h3>
-                <p>سرامیکی | سایز 02</p>
-                <p>۳۵۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-            <article class="product-card">
-                <img src="images/french-press.jpg"
-                     alt="فرنچ پرس">
-
-                <h3>فرنچ پرس</h3>
-                <p>۶۰۰ میلی‌لیتر</p>
-                <p>۸۵۰٬۰۰۰ تومان</p>
-
-                <a href="product-details.html">
-                    مشاهده محصول
-                </a>
-            </article>
-
-        </div>
-    </div>
-
-</section>
-</main>
-
-<!-- Footer -->
-<footer>
-
-    <div class="footer-content">
-
-        <div class="footer-logo">
-            <h2>☕ Dark Roast</h2>
-            <p>تجربه‌ای متفاوت از دنیای قهوه</p>
+        <div class="footer-bottom">
+            <p>© تمامی حقوق برای فروشگاه Dark Roast محفوظ است.</p>
         </div>
 
-        <div class="footer-links">
-            <h3>دسترسی سریع</h3>
-
-            <a href="index.html">صفحه اصلی</a>
-            <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید</a>
-            <a href="orders.html">سفارش‌های من</a>
-        </div>
-
-        <div class="footer-contact">
-            <h3>ارتباط با ما</h3>
-            <p>ایمیل: amiraliousia@gmail.com</p>
-        </div>
-
-    </div>
-
-    <div class="footer-bottom">
-        <p>© تمامی حقوق برای فروشگاه Dark Roast محفوظ است.</p>
-    </div>
-
-</footer>
+    </footer>
 
 </body>
 </html>
+```

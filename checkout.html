@@ -1,183 +1,257 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>تکمیل سفارش | Dark Roast</title>
+
+    <title>تسویه حساب | Dark Roast</title>
+
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
+
 <body>
 
-<header>
-    <div class="logo">
-        <h2>☕ Dark Roast</h2>
-    </div>
+    <!-- Header -->
+    <header class="site-header">
 
-    <nav>
-        <a href="index.html">صفحه اصلی</a>
-        <a href="products.html">محصولات</a>
-        <a href="cart.html">سبد خرید</a>
-        <a href="orders.html">سفارش‌های من</a>
-    </nav>
-</header>
+        <div class="container header-content">
 
-<main>
-    <section class="checkout-page">
+            <a href="index.html" class="logo">
+                <span>☕</span>
+                Dark Roast
+            </a>
 
-        <h1>تکمیل اطلاعات سفارش</h1>
-        <p class="checkout-description">
-            برای ثبت سفارش، اطلاعات زیر را وارد کنید.
-        </p>
+            <nav class="main-nav">
+                <a href="index.html">خانه</a>
+                <a href="products.html">محصولات</a>
+                <a href="orders.html">سفارش‌های من</a>
+                <a href="cart.html">
+                    سبد خرید (<span id="cart-count">0</span>)
+                </a>
+            </nav>
 
-        <form class="checkout-form" action="orders.html" method="get">
+        </div>
 
-            <div class="form-section">
-                <h2>اطلاعات شخصی</h2>
+    </header>
+
+
+    <!-- Main -->
+    <main class="container">
+
+        <section class="page-header">
+
+            <h1>تسویه حساب</h1>
+
+            <p>
+                اطلاعات خود را برای ثبت سفارش وارد کنید.
+            </p>
+
+        </section>
+
+
+        <section class="checkout-section">
+
+            <form class="checkout-form" id="checkout-form">
+
+                <h2>اطلاعات تحویل سفارش</h2>
 
                 <div class="form-group">
+
                     <label for="fullname">نام و نام خانوادگی</label>
+
                     <input
                         type="text"
                         id="fullname"
                         name="fullname"
                         placeholder="نام کامل خود را وارد کنید"
-                        required>
+                        required
+                    >
+
                 </div>
 
-                <div class="form-group">
-                    <label for="phone">شماره تلفن</label>
-                    <input
-                        type="tel"
-                        id="phone"
-                        name="phone"
-                        placeholder="مثلاً 09123456789"
-                        required>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="phone">شماره موبایل</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="09123456789"
+                            pattern="09[0-9]{9}"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">ایمیل</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                        >
+
+                    </div>
+
                 </div>
 
-                <div class="form-group">
-                    <label for="email">ایمیل</label>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="example@email.com">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="province">استان</label>
+
+                        <input
+                            type="text"
+                            id="province"
+                            name="province"
+                            placeholder="نام استان"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="city">شهر</label>
+
+                        <input
+                            type="text"
+                            id="city"
+                            name="city"
+                            placeholder="نام شهر"
+                            required
+                        >
+
+                    </div>
+
                 </div>
-            </div>
 
-            <div class="form-section">
-                <h2>اطلاعات ارسال</h2>
 
                 <div class="form-group">
-                    <label for="province">استان</label>
-                    <input
-                        type="text"
-                        id="province"
-                        name="province"
-                        placeholder="استان محل سکونت"
-                        required>
-                </div>
 
-                <div class="form-group">
-                    <label for="city">شهر</label>
-                    <input
-                        type="text"
-                        id="city"
-                        name="city"
-                        placeholder="شهر محل سکونت"
-                        required>
-                </div>
+                    <label for="address">آدرس دقیق</label>
 
-                <div class="form-group">
-                    <label for="address">آدرس کامل</label>
                     <textarea
                         id="address"
                         name="address"
                         rows="4"
-                        placeholder="آدرس دقیق محل تحویل سفارش"
-                        required></textarea>
+                        placeholder="آدرس کامل محل تحویل سفارش"
+                        required
+                    ></textarea>
+
                 </div>
 
+
                 <div class="form-group">
+
                     <label for="postal-code">کد پستی</label>
+
                     <input
                         type="text"
                         id="postal-code"
                         name="postal-code"
                         placeholder="کد پستی ۱۰ رقمی"
-                        required>
-                </div>
-            </div>
+                        pattern="[0-9]{10}"
+                        required
+                    >
 
-            <div class="form-section">
+                </div>
+
+
                 <h2>روش پرداخت</h2>
 
-                <div class="payment-option">
-                    <input
-                        type="radio"
-                        id="online"
-                        name="payment"
-                        value="online"
-                        required>
-                    <label for="online">
+                <div class="payment-options">
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="online"
+                            required
+                        >
+
                         پرداخت آنلاین
-                    </label>
-                </div>
 
-                <div class="payment-option">
-                    <input
-                        type="radio"
-                        id="cash"
-                        name="payment"
-                        value="cash">
-                    <label for="cash">
+                    </label>
+
+
+                    <label class="payment-option">
+
+                        <input
+                            type="radio"
+                            name="payment"
+                            value="cash"
+                        >
+
                         پرداخت هنگام تحویل
+
                     </label>
+
                 </div>
-            </div>
 
-            <div class="checkout-total">
-                <span>مبلغ نهایی سفارش:</span>
-                <strong>۸۱۰٬۰۰۰ تومان</strong>
-            </div>
 
-            <button type="submit" class="hero-button">
-                تأیید و ثبت سفارش
-            </button>
+                <div class="checkout-summary">
 
-        </form>
+                    <h2>خلاصه سفارش</h2>
 
-    </section>
-</main>
+                    <div class="summary-row">
 
-<footer>
-    <div class="footer-content">
+                        <span>تعداد محصولات:</span>
 
-        <div class="footer-logo">
-            <h2>☕ Dark Roast</h2>
-            <p>تجربه‌ای متفاوت از دنیای قهوه</p>
+                        <span id="checkout-count">۰</span>
+
+                    </div>
+
+
+                    <div class="summary-row">
+
+                        <span>مبلغ سفارش:</span>
+
+                        <strong id="checkout-total">۰ تومان</strong>
+
+                    </div>
+
+                </div>
+
+
+                <button type="submit" class="btn checkout-submit">
+                    ثبت نهایی سفارش
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>
+                © 2026 Dark Roast | تمامی حقوق محفوظ است.
+            </p>
+
         </div>
 
-        <div class="footer-links">
-            <h3>دسترسی سریع</h3>
-            <a href="index.html">صفحه اصلی</a>
-            <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید</a>
-            <a href="orders.html">سفارش‌های من</a>
-        </div>
-
-        <div class="footer-contact">
-            <h3>ارتباط با ما</h3>
-            <p>ایمیل: info@darkroast.com</p>
-            <p>تلفن: ۰۲۱-۱۲۳۴۵۶۷۸</p>
-        </div>
-
-    </div>
-
-    <div class="footer-bottom">
-        <p>© تمامی حقوق برای فروشگاه Dark Roast محفوظ است.</p>
-    </div>
-</footer>
+    </footer>
 
 </body>
+
 </html>
